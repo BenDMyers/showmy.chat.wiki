@@ -1,7 +1,5 @@
 > _This guide will show you how to set up your own version of this codebase, run the project locally, and how to request your changes be merged into the main code to be deployed for all to use._
 
-# Getting Started
-
 **showmy.chat** uses a _fork → clone → edit → pull request_ workflow that is common to many open source projects across GitHub. This workflow ensures you have the flexibility to make changes you need on your end and, when you're ready, request that those changes be merged in. This workflow also makes open source contributions easier for project maintainers, as they can review code when they're ready, and they don't have to extend powerful project permissions to all would-be contributors.
 
 ## Prerequisites
